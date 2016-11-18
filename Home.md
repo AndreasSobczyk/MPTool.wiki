@@ -32,4 +32,4 @@
 * Relationships
  + [New-MPToolHostingRelationship](https://github.com/AndreasSobczyk/MPTool/wiki/New-MPToolHostingRelationship)  
 
-* [Change Log](https://github.com/AndreasSobczyk/MPTool_Private/wiki/Change-Log)
+* [Change Log](https://github.com/AndreasSobczyk/MPTool/wiki/Change-Log)
